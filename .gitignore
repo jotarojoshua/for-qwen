@@ -1,0 +1,81 @@
+```
+# Compiled and build artifacts
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Rust-specific
+Cargo.lock
+**/target/
+**/.cargo/
+**/Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Build directories
+build/
+dist/
+**/build/
+**/dist/
+
+# Gradle
+.gradle/
+**/.gradle/
+
+# MyPy
+.mypy_cache/
+**/.mypy_cache/
+
+# Pytest
+.pytest_cache/
+**/.pytest_cache/
+```
